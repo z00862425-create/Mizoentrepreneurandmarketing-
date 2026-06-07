@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mizo Digital Entrepreneur</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo">MizoDigital</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>I Business Kan Tiforza Dawn NGE?</h1>
+        <p>Digital marketing leh entrepreneurship hmangin i sumdawnna hi a sang ber thleng pui rawh.</p>
+        <a href="#" class="btn">Min Dawr Rawh</a>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <h2>Kan Rawngbawlna Hrang Hrangte</h2>
+        <div class="service-container">
+            <div class="card">
+                <h3>Social Media Marketing</h3>
+                <p>Facebook, Instagram, leh TikTok hmanga i thil zawrh tihlar leh hralh tam dan kawng kan kawhhmuh ang che.</p>
+            </div>
+            <div class="card">
+                <h3>Website Design</h3>
+                <p>I business tana tling tlâk leh changkang tak website kan siamsak thei che.</p>
+            </div>
+            <div class="card">
+                <h3>Business Coaching</h3>
+                <p>Digital entrepreneur nih i duh a, bul tan dan i hriat loh chuan kan kaihhruai thei che.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 MizoDigital. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
